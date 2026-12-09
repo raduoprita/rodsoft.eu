@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RODSoft, éditeur de logiciels</title>
+  <meta name="description" content="RODSoft SAS édite SecuSteri, le logiciel de traçabilité de la stérilisation. Coordonnées et mentions légales.">
+  <link rel="canonical" href="https://rodsoft.eu/">
+  <style>
+    :root {
+      --paper: #f7f9fa;
+      --ink: #12213a;
+      --teal: #0f766e;
+      --muted: #55657a;
+      --rule: #d3dbe3;
+      --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+      --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #0e1a2e;
+        --ink: #e6ecf2;
+        --teal: #5ec4b8;
+        --muted: #9fb0c3;
+        --rule: #2a3a52;
+      }
+    }
+
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 1.0625rem;
+      line-height: 1.6;
+    }
+    .sheet {
+      max-width: 62rem;
+      margin: 0 auto;
+      padding: clamp(2rem, 7vw, 5.5rem) clamp(1.25rem, 5vw, 3rem) 3rem;
+    }
+
+    .name {
+      margin: 0;
+      font-family: var(--serif);
+      font-weight: 600;
+      font-size: clamp(3.25rem, 13vw, 8rem);
+      line-height: 0.95;
+      letter-spacing: -0.02em;
+    }
+    .name + .rule {
+      width: clamp(4rem, 12vw, 7rem);
+      height: 0.3rem;
+      margin: clamp(1.25rem, 3vw, 2rem) 0 0;
+      border: 0;
+      background: var(--teal);
+    }
+
+    .languages {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+      margin-top: clamp(2.5rem, 6vw, 4.5rem);
+    }
+    @media (min-width: 46rem) {
+      .languages { grid-template-columns: 1fr 1fr; gap: 4rem; }
+    }
+    .languages h2 {
+      margin: 0 0 0.75rem;
+      font-family: var(--serif);
+      font-weight: 600;
+      font-size: 1.5rem;
+      line-height: 1.25;
+    }
+    .languages p { margin: 0 0 1rem; max-width: 34em; }
+
+    a {
+      color: var(--teal);
+      text-decoration-thickness: 0.08em;
+      text-underline-offset: 0.18em;
+    }
+    a:hover { text-decoration-thickness: 0.16em; }
+    a:focus-visible {
+      outline: 0.16rem solid var(--teal);
+      outline-offset: 0.2rem;
+      border-radius: 0.15rem;
+    }
+
+    .legal {
+      margin-top: clamp(3rem, 8vw, 5.5rem);
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--rule);
+      color: var(--muted);
+      font-size: 0.875rem;
+      line-height: 1.55;
+    }
+    .legal h2 {
+      margin: 0 0 1rem;
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 0.9375rem;
+      font-weight: 600;
+    }
+    .legal dl {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.15rem 1.5rem;
+      margin: 0;
+    }
+    .legal dt { color: var(--ink); }
+    .legal dd { margin: 0 0 0.75rem; }
+    @media (min-width: 46rem) {
+      .legal dl { grid-template-columns: 14rem 1fr; }
+      .legal dd { margin: 0 0 0.35rem; }
+    }
+  </style>
+</head>
+<body>
+  <main class="sheet">
+    <h1 class="name">RODSoft</h1>
+    <hr class="rule">
+
+    <div class="languages">
+      <section lang="fr">
+        <h2>Éditeur de logiciels dans le sud-ouest de la France</h2>
+        <p>RODSoft conçoit et édite des logiciels pour les professionnels. Son principal produit, SecuSteri, assure la traçabilité de la stérilisation des instruments pour les cabinets dentaires, les vétérinaires, les podologues et les tatoueurs.</p>
+        <p><a href="https://www.secusteri.com/fr">Voir SecuSteri</a></p>
+        <p>Pour nous écrire&nbsp;: <a href="mailto:contact@rodsoft.eu">contact@rodsoft.eu</a></p>
+      </section>
+
+      <section lang="en">
+        <h2>Software publisher in south-west France</h2>
+        <p>RODSoft designs and publishes software for professionals. Its main product, SecuSteri, keeps the sterilization traceability records of dental practices, veterinarians, podiatrists and tattoo studios.</p>
+        <p><a href="https://www.secusteri.com/en">See SecuSteri</a></p>
+        <p>To write to us: <a href="mailto:contact@rodsoft.eu">contact@rodsoft.eu</a></p>
+      </section>
+    </div>
+
+    <footer class="legal" lang="fr">
+      <h2>Mentions légales</h2>
+      <dl>
+        <dt>Éditeur</dt>
+        <dd>RODSoft SAS, société par actions simplifiée au capital de 5&nbsp;000&nbsp;€</dd>
+
+        <!-- Once the Kbis arrives, replace the next line with "RCS Cahors 000 000 000"
+             and add two rows: SIRET, and "Numéro de TVA" (from the tax office). -->
+        <dt>Immatriculation</dt>
+        <dd>En cours d'immatriculation au RCS de Cahors</dd>
+
+        <dt>Siège social</dt>
+        <dd>314 Route de la Plaine, 46100 Planioles, France</dd>
+
+        <dt>Directeur de la publication</dt>
+        <dd>Dan-Radu Opriță</dd>
+
+        <dt>Contact</dt>
+        <dd><a href="mailto:contact@rodsoft.eu">contact@rodsoft.eu</a></dd>
+
+        <dt>Hébergement</dt>
+        <dd>GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis</dd>
+      </dl>
+    </footer>
+  </main>
+</body>
+</html>
